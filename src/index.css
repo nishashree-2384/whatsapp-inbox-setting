@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root { height: 100%; }
+body { @apply bg-gray-50 text-gray-900 font-sans; }
+
+.scroller { scrollbar-width: thin; }
+
+/* Hover micro-interaction for chat tiles */
+.chat-tile:hover { transform: translateX(4px); transition: transform 120ms ease; }
+
+/* Typing indicator */
+.typing-dot { width:6px; height:6px; border-radius:9999px; background:#9CA3AF; margin:0 2px; animation: blink 1s infinite; }
+@keyframes blink { 50% { opacity: 0.2; } }

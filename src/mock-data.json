@@ -1,0 +1,33 @@
+{
+  "chats": [
+    {
+      "id": "c1",
+      "name": "Priya Sharma",
+      "phone": "+91 98765 43210",
+      "lastMessage": "Thanks — received the order!",
+      "lastTime": "2025-09-11T14:22:00.000Z",
+      "unread": 2,
+      "orderId": "ORD-1001",
+      "tags": ["VIP","Late-night"],
+      "messages": [
+        {"id":"m1","from":"customer","text":"Hi, is the cake eggless?","time":"2025-09-11T13:50:00.000Z","status":"read"},
+        {"id":"m2","from":"me","text":"Yes, it's eggless 🎂","time":"2025-09-11T13:55:00.000Z","status":"read"},
+        {"id":"m3","from":"customer","text":"Thanks — received the order!","time":"2025-09-11T14:22:00.000Z","status":"delivered"}
+      ]
+    },
+    {
+      "id": "c2",
+      "name": "Rahul Verma",
+      "phone": "+91 91234 56789",
+      "lastMessage": "Can I reschedule delivery?",
+      "lastTime": "2025-09-12T09:05:00.000Z",
+      "unread": 0,
+      "orderId": "ORD-1002",
+      "tags": ["New"],
+      "messages": [
+        {"id":"m1","from":"customer","text":"Can I reschedule delivery to tomorrow?","time":"2025-09-12T08:58:00.000Z","status":"read"},
+        {"id":"m2","from":"me","text":"Sure — which time suits you?","time":"2025-09-12T09:05:00.000Z","status":"read"}
+      ]
+    }
+  ]
+}
